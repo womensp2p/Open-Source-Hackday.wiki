@@ -61,6 +61,14 @@ We will be using this repo to submit our hackday code! Please take a look at the
 
 ## Project 2: Women's P2P Website Redesign
 
+The [current website](womensp2p.org) is hosted on PHP / Drupal 7. In addition to giving space giving space for existing pages, we would like to organize the website for a better outreach, and multimedia-forward documentation of the women's campaigns we are supporting. We would expect you to build the website using Python / Django.
+### Skills required
+* Good design skills for the frontend
+* Python / Django
+
+### Preparation
+Some ideas and wireframes will be added over the weekend.  Please feel free to research, come with ideas.
+
 # Opening a pull request
 
 * Please help us follow the best practice to make it easy for the reviewer as well as the contributor. We want to focus on the code quality more than on managing pull request ethics.
