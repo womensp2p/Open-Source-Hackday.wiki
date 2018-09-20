@@ -82,10 +82,6 @@ Include as many relevant details about the environment you experienced the bug i
   - Operating System and version (desktop or mobile):
   - Link to your project:
 
-# Branch policy 
-
-* Developers should commit code to the development branch. 
-
 # Code review
 
 * Atleast one reviewer(mentor) have to approve the pull request before merging. 
