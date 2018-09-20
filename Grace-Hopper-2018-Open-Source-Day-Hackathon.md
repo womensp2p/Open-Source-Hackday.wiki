@@ -8,9 +8,13 @@ As a way to help overcome these barriers, Women's P2P Network is creating a “t
 
 ## GHC Open Source Day Hackathon 2018 Projects
 
+### "Testimony" Prototype
+
 The goal of the GHC projects will be to create a scaled-down demo that will allow for iteration with women's organizations and supporters.  
 
 Our target users are someone who may not have a smartphone with good internet connectivity. Most of them (Women in Kenya especially) have brick phones, which have the capability of sending SMS. To build an inclusive demo, we want to handle SMS, MMS (Pictures), Video to be sent to different support groups. For now, we want to use Twitter as our primary support group and Twilio network for sharing the SMS texts, MMS, Videos via the mobile network. Every SMS sent to the registered Twilio number must be posted as a tweet on twitter account (We want to use our Women's P2P account for the final product, but for hackday we want to use a demo account) Support messages/ replies to the tweet must be sent back to the same number as SMS/MMS/Video.
+
+### Mobile Phone Version
 
 We want to build a basic demo/prototype, where someone with a mobile phone (not a smartphone necessarily)
 - Messages(SMS/MMS/Video) sent via Twilio must be tweeted onto the demo twitter account.
@@ -18,6 +22,8 @@ We want to build a basic demo/prototype, where someone with a mobile phone (not 
 - All the rest calls related to Twilio and Twitter must be handled within the flask app.
 
 ![](https://github.com/womensp2p/P2P-Project-Breakdown/blob/master/osd_implementation.png)
+
+### Web Client Version
 
 Apart from the mobile phone support, we want to build a web client as well, from which people can share messages/ high-quality videos/ Images to send it to support groups. 
 Please have a look at the [React Native client](https://github.com/womensp2p/P2P-Project-Breakdown/wiki/Women's-P2P-toolkit-web-client).
@@ -84,4 +90,4 @@ Include as many relevant details about the environment you experienced the bug i
 
 # Code review
 
-* Atleast one reviewer(mentor) have to approve the pull request before merging. 
+* At least one reviewer(mentor) have to approve the pull request before merging. 
